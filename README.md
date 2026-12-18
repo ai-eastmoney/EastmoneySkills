@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1><img src="https://raw.githubusercontent.com/ai-eastmoney/.github/main/profile/mx-logo.png" width="30" height="30" align="absmiddle" alt=""> EastmoneySkills · 东方财富妙想金融技能库</h1>
+<h1><img src="./.github/mx-logo.png" width="30" height="30" align="absmiddle" alt="妙想 Logo"> EastmoneySkills · 东方财富妙想金融技能库</h1>
 
 **简体中文** · [English](./README.en.md)
 
@@ -14,9 +14,7 @@
 
 </div>
 
-以东方财富金融数据、Choice 数据能力与妙想研究服务为基础，提供 **47 个 Skill、10 类业务能力**，覆盖股票、基金、ETF、债券、企业、行业、期货、宏观与政策，以及研报复盘和程序化取数。
-
-从“查一个指标”到“完成一份研究报告”，按任务选择所需能力，通过自然语言调用，并按相应流程交付数据表、分析结论或研究文档。
+以东方财富金融数据、Choice 数据能力与妙想研究服务为基础，提供 **47 个 Skill、10 类业务能力**，覆盖股票、基金、ETF、债券、企业、行业、期货、宏观与政策，以及研报复盘和程序化取数。从“查一个指标”到“完成一份研究报告”，按任务选择所需能力，通过自然语言调用，并按相应流程交付数据表、分析结论或研究文档。
 
 
 ## 🧭 项目概览
